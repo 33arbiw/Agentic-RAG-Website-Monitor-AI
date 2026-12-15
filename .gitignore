@@ -1,0 +1,13 @@
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+# Local database and generated files
+multi_monitor.db
+website_fingerprints.json
+website_monitor_report.pdf

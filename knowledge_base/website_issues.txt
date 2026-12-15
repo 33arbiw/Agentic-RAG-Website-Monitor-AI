@@ -1,0 +1,95 @@
+
+ISSUE: Missing Meta Description
+
+PROBLEM:
+A webpage does not have a meta description.
+Search engines may show other page text in search results.
+
+SOLUTION:
+Add a meaningful meta description inside the HTML head section.
+
+
+ISSUE: Broken Links
+
+PROBLEM:
+A website link points to a page that cannot be accessed.
+
+SOLUTION:
+Check the destination URL.
+Correct the URL or replace it with a working link.
+
+
+ISSUE: Slow Website Performance
+
+PROBLEM:
+A website takes a long time to respond.
+
+SOLUTION:
+Optimize images, reduce unnecessary scripts,
+and improve server response time.
+
+
+ISSUE: Missing Image Alt Text
+
+PROBLEM:
+An image does not have alternative text.
+Screen readers may not be able to explain the image.
+
+SOLUTION:
+Add a meaningful alt attribute to the image.
+
+
+ISSUE: Missing H1 Heading
+
+PROBLEM:
+A webpage does not contain a main H1 heading.
+
+SOLUTION:
+Add a clear H1 heading describing the main topic of the page.
+
+
+ISSUE: Missing Form Labels
+
+PROBLEM:
+A form field does not have an accessible label.
+
+SOLUTION:
+Add a properly associated HTML label or an accessible name.
+
+ISSUE: Missing Page Title
+
+PROBLEM:
+A webpage does not contain a meaningful HTML title.
+This can make it difficult for users and search engines
+to understand the page topic.
+
+SOLUTION:
+Add a unique and descriptive title tag
+inside the HTML head section.
+
+
+ISSUE: Missing HTML Language
+
+PROBLEM:
+The webpage does not declare its primary language.
+This may affect screen readers and language detection.
+
+SOLUTION:
+Add the correct lang attribute to the HTML element.
+For example: <html lang="en">
+
+
+ 
+ISSUE: Old Copyright Year
+
+PROBLEM:
+A website displays an old copyright year.
+This may indicate that the website footer has not been updated.
+However, an old copyright year does not necessarily mean
+the website's actual content is outdated.
+
+SOLUTION:
+Review the copyright year displayed in the website footer.
+If appropriate, update it to the current year.
+Also verify that the website's actual information
+and content are still accurate.
