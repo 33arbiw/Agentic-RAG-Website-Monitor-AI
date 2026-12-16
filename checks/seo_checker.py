@@ -1,6 +1,10 @@
 
-def check_html(soup):
+def check_html(soup, is_likely_dynamic=False):
     issues = []
+
+    # Detect whether the initial HTML may be incomplete
+    if is_likely_dynamic:
+        return issues
 
     # 1. Check the page title
     title = soup.find("title")
@@ -14,7 +18,10 @@ def check_html(soup):
         attrs={"name": "description"}
     )
 
-    if not description or not description.get("content", "").strip():
+    if (
+        not description
+        or not description.get("content", "").strip()
+    ):
         issues.append("Missing meta description")
 
     # 3. Check the H1 heading
@@ -31,5 +38,3 @@ def check_html(soup):
             issues.append("Image missing alt text")
 
     return issues
-
-
